@@ -24,3 +24,17 @@ Size: 598
 SHA256: 6a595efdc87061cff30d72f16f75ab6daca08b9f6a60082a0ed63d8759eb0f4c
 SHA512: b16097fd3c234bd367302b272744b69a01da16b5402eafca00e3594c8b9bdad1b2aa07b4224f09560395952804f6aa167f95bd5e48786fbf6e0ce420bbc0c874
 
+Package: alvion-release
+Version: 1.0.2
+Architecture: all
+Maintainer: Alvion OS
+Section: misc
+Priority: optional
+Depends: picom, slick-greeter, xfce4-screensaver, xfconf, dconf-cli, python3
+Description: Alvion OS 1.0.2 - desempenho e estabilidade
+ Ajusta memoria, efeitos graficos e bloqueio de tela em sessoes Alvion XFCE.
+Filename: pool/alvion-release_1.0.2_all.deb
+Size: 2796
+SHA256: 37e08919e2b5c418ecca3627d4f613356b712121af0ff128df6a90547d9a5b51
+SHA512: b83ccaa223319e839b6fb9aa1a13d3875b11fcbd301589e7625e8d7f20d8e96e04b752d8162eda7d26d8c7ce8224c229a3b60713ac40df76d4c22513a3703e78
+
