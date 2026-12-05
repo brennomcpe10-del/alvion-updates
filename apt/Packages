@@ -1,0 +1,26 @@
+Package: alvion-release
+Version: 1.0.0
+Architecture: all
+Maintainer: Alvion OS
+Section: misc
+Priority: optional
+Description: Identificador de versao do Alvion OS
+ Pacote inicial para validar atualizacoes assinadas do Alvion OS.
+Filename: pool/alvion-release_1.0.0_all.deb
+Size: 598
+SHA256: a526fa8d94f9e5681623fa2eb3738297aabcb502257d548b57f4fb120ad7fcb2
+SHA512: e7c3579a2f91864dacb3826f0a00fa9328b014ca6af1f3dd1bd2a8cb4a3f6e1a74db97780a5da1310f7581d52b23f404f6e4de3757e00238cfea6edb9d99243a
+
+Package: alvion-release
+Version: 1.0.1
+Architecture: all
+Maintainer: Alvion OS
+Section: misc
+Priority: optional
+Description: Identificador de versao do Alvion OS
+ Pacote inicial para validar atualizacoes assinadas do Alvion OS.
+Filename: pool/alvion-release_1.0.1_all.deb
+Size: 598
+SHA256: 6a595efdc87061cff30d72f16f75ab6daca08b9f6a60082a0ed63d8759eb0f4c
+SHA512: b16097fd3c234bd367302b272744b69a01da16b5402eafca00e3594c8b9bdad1b2aa07b4224f09560395952804f6aa167f95bd5e48786fbf6e0ce420bbc0c874
+

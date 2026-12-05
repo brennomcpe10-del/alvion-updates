@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: Alvion OS
+Label: Alvion OS
+Architectures: amd64 all
+Description: Atualizacoes assinadas do Alvion OS
+Date: Fri, 04 Dec 2026 23:59:19 GMT
+Valid-Until: Wed, 02 Jun 2027 23:59:19 GMT
+SHA256:
+ 360e3e8d1f910b4ea493c520582c86406aa6d7bd093fea97a51fb82f76af32ca 986 Packages
+ 25c9ae289873f08aefa7d1c215d0e214dd2dac0a628cdc5cd6c03f98cf3d5ac4 485 Packages.gz
+SHA512:
+ c137805d7c1dcd95219f7e323b111d6b8b99a9ef506e7bbeae020a00a3aaed8b58f82aae9c7e7915805e5b0d41a3da08177c8b9720d62f17e057f7f53538b047 986 Packages
+ ebba667d2b975b443d9b5f9a1cbf492cdc768f399bdae198b2700d56b6f6af86d2db7884559dc900d66d8b860c42580e00592f35027136c8699d5b7e74ca41a0 485 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCAAdFiEEy01xmWrsqsO+Rkp8pkskrUfD4kwFAmsTU9cACgkQpkskrUfD
+4kxmcwv/c9GoR5HpSEilRZtwyTOLqC83zD1GE6evzkpl4+q7kfABZxjsAkvk9nhe
+1CjB2rULVLo6M+o7p+XgTNpa9k8/GMR7dvCn7aMdfHumzoUlZS13sQuX5zjZme6Z
+shHD2W0lr7Zxy3NnYK64LSFgt0b38PPl3uMV42W9WwJtta1IQXZXzed62kjkb2qC
+Tcc5Xjw7ExBbRoeP2Ypw7Jn0J2ESjCAjAITi0SIWM3za1gX027fNYjtbk5Oszbn5
+1u3KN0zEUEqh5+Ya05UQaTJqR2+aLVAXWN+8odwDrxaHo0N6HiT4E4zjVlvFj0m4
+YPR3Yi16RmPc2Id64R6n3PeufU/IWbiI3btbYfG2f8e7tTNtVRfBkcMAsOAsplbA
+uFrEq5NuHK9S8OmZvefCMSGRowAUl1FfAKgDTsgqaMe7oOtYlyWCCigw/iGp8nCq
+KZnwje6TA7AWff96yleWkRpHcyimqJAuxQpYe18w74kONSxqVpI2Q5fqtiTn/0v/
+CfJOe6DW
+=YBed
+-----END PGP SIGNATURE-----
